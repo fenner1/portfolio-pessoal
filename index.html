@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+  <!-- ===== META TAGS BÁSICAS ===== -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfólio pessoal de Arthur Fenner — estudante de Engenharia de Software." />
+  <title>Arthur Fenner | Portfólio</title>
+
+  <!-- Google Fonts: Sora (títulos) + Inter (corpo) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Folha de estilos principal -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ================================================
+       HEADER — NAVEGAÇÃO PRINCIPAL (fixa no topo)
+       Contém: logo, links de âncora, botão de tema e
+       botão hambúrguer para dispositivos móveis.
+  ================================================ -->
+  <header class="header" id="header">
+    <nav class="nav container">
+
+      <!-- Logotipo / Nome -->
+      <a href="#sobre" class="nav__logo">&lt;<span>AF</span>/&gt;</a>
+
+      <!-- Links de navegação por âncora — leva à seção sem recarregar a página -->
+      <ul class="nav__links" id="navLinks">
+        <li><a href="#sobre"    class="nav__link active">Sobre mim</a></li>
+        <li><a href="#formacao" class="nav__link">Formação</a></li>
+        <li><a href="#portfolio" class="nav__link">Portfólio</a></li>
+        <li><a href="#contato"  class="nav__link">Contato</a></li>
+      </ul>
+
+      <!-- Ações: botão de tema + hambúrguer (mobile) -->
+      <div class="nav__actions">
+
+        <!-- Botão que alterna entre tema claro e escuro via JavaScript -->
+        <button class="btn-theme" id="themeToggle" aria-label="Alternar tema claro/escuro">
+          <span class="icon-sun">☀️</span>
+          <span class="icon-moon">🌙</span>
+        </button>
+
+        <!-- Botão hambúrguer: visível apenas em telas menores (CSS media query) -->
+        <button class="btn-hamburger" id="menuToggle"
+                aria-label="Abrir/fechar menu de navegação"
+                aria-expanded="false"
+                aria-controls="navLinks">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+      </div>
+    </nav>
+  </header>
+
+
+  <!-- ================================================
+       SEÇÃO 1 — SOBRE MIM
+       Conteúdo: apresentação pessoal, hobbies e foto.
+  ================================================ -->
+  <section id="sobre" class="section section--hero">
+    <div class="container hero">
+
+      <!-- Coluna de texto -->
+      <div class="hero__text">
+        <p class="hero__eyebrow">Olá, mundo! 👋</p>
+
+        <!-- Nome e área de atuação -->
+        <h1 class="hero__title">
+          Sou <span class="highlight">Arthur Fenner</span>,<br>
+          estudante de Engenharia de Software
+        </h1>
+
+        <!-- Texto de apresentação pessoal -->
+        <p class="hero__bio">
+          Estudante de Engenharia de Software na Uninter, apaixonado por
+          tecnologia e desenvolvimento. Busco sempre aprender novas
+          habilidades e estou em busca da primeira oportunidade profissional.
+        </p>
+
+        <!-- Hobbies e interesses -->
+        <div class="hero__tags">
+          <span class="tag">💻 Programação</span>
+          <span class="tag">🎮 Jogos</span>
+          <span class="tag">🌍 Viagem</span>
+          <span class="tag">🎵 Música</span>
+        </div>
+
+        <!-- Botão que leva à seção de contato -->
+        <a href="#contato" class="btn btn--primary">Fale comigo</a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ================================================
+       SEÇÃO 2 — FORMAÇÃO
+       Conteúdo: timeline educacional + tabela de idiomas.
+  ================================================ -->
+  <section id="formacao" class="section section--alt">
+    <div class="container">
+      <h2 class="section__title">Formação</h2>
+      <p class="section__subtitle">Minha trajetória acadêmica e habilidades</p>
+
+      <!-- TIMELINE: lista a formação em ordem cronológica (mais recente primeiro) -->
+      <div class="timeline">
+
+        <!-- Item 1: Curso atual -->
+        <article class="timeline__item">
+          <div class="timeline__dot"></div>
+          <div class="timeline__content card">
+            <span class="card__badge">Em andamento</span>
+            <h3 class="card__title">Bacharelado em Engenharia de Software</h3>
+            <p class="card__institution">Centro Universitário Internacional Uninter</p>
+            <p class="card__period">📅 2025 – 2029</p>
+            <p class="card__desc">
+              Bacharelado que capacita o profissional a projetar, desenvolver, testar e manter sistemas e aplicativos.
+            </p>
+          </div>
+        </article>
+
+        <!-- Item 2: Ensino Médio -->
+        <article class="timeline__item">
+          <div class="timeline__dot"></div>
+          <div class="timeline__content card">
+            <span class="card__badge card__badge--done">Concluído</span>
+            <h3 class="card__title">Ensino Médio</h3>
+            <p class="card__period">📅 2023 – 2025</p>
+          </div>
+        </article>
+
+        <!-- Item 3: Curso extra -->
+        <article class="timeline__item">
+          <div class="timeline__dot"></div>
+          <div class="timeline__content card">
+            <span class="card__badge card__badge--done">Concluído</span>
+            <h3 class="card__title">Algoritmos e Lógica de Programação</h3>
+            <p class="card__institution">Curso em Vídeo</p>
+            <p class="card__period">📅 2025</p>
+            <p class="card__desc">
+              Carga horária de 40 horas.
+            </p>
+          </div>
+        </article>
+
+      </div><!-- /timeline -->
+
+      <!-- IDIOMAS -->
+      <h3 class="subsection__title">Idiomas</h3>
+      <div class="skills-grid">
+
+        <!-- Idioma 1 -->
+        <div class="skill-card">
+          <p class="skill-card__lang">🇧🇷 Português</p>
+          <div class="skill-bar">
+            <!-- --fill: porcentagem de proficiência (0% a 100%) -->
+            <div class="skill-bar__fill" style="--fill: 100%"></div>
+          </div>
+          <p class="skill-card__level">Nativo</p>
+        </div>
+
+        <!-- Idioma 2 -->
+        <div class="skill-card">
+          <p class="skill-card__lang">🇺🇸 Inglês</p>
+          <div class="skill-bar">
+            <div class="skill-bar__fill" style="--fill: 60%"></div>
+          </div>
+          <p class="skill-card__level">Intermediário</p>
+        </div>
+
+
+      </div><!-- /skills-grid -->
+    </div>
+  </section>
+
+
+  <!-- ================================================
+       SEÇÃO 3 — PORTFÓLIO
+       Conteúdo: cards de projetos com links.
+  ================================================ -->
+  <section id="portfolio" class="section">
+    <div class="container">
+      <h2 class="section__title">Portfólio</h2>
+      <p class="section__subtitle">Projetos e trabalhos que desenvolvi</p>
+
+      <div class="projects-grid">
+
+        <!-- Trabalhos -->
+        <article class="project-card">
+          <div class="project-card__icon">🌐</div>
+          <h3 class="project-card__title">Em busca do meu primeiro trabalho!</h3>
+          <p class="project-card__desc">
+            Estou em busca da minha primeira experiência profissional na área da Tecnologia da Informação.
+          </p>
+        </article>
+
+
+      </div><!-- /projects-grid -->
+    </div>
+  </section>
+
+
+  <!-- ================================================
+       SEÇÃO 4 — CONTATO
+       Conteúdo: formulário com validação em JavaScript.
+       Campos obrigatórios: nome, e-mail, mensagem.
+  ================================================ -->
+  <section id="contato" class="section section--alt">
+    <div class="container">
+      <h2 class="section__title">Contato</h2>
+      <p class="section__subtitle">Vamos conversar? Envie uma mensagem!</p>
+
+      <!--
+        FORMULÁRIO DE CONTATO
+        novalidate: desativa a validação nativa do browser para usarmos a nossa (JavaScript)
+      -->
+      <form class="contact-form" id="contactForm" novalidate>
+
+        <!-- Campo: Nome completo -->
+        <div class="form-group">
+          <label for="name" class="form-label">
+            Nome completo <span aria-hidden="true" class="required-mark">*</span>
+          </label>
+          <input
+            type="text"
+            id="name"
+            name="name"
+            class="form-input"
+            placeholder="Digite seu nome completo"
+            autocomplete="name"
+            aria-required="true"
+            aria-describedby="nameError"
+          />
+          <!-- Mensagem de erro exibida pelo JavaScript quando o campo é inválido -->
+          <span class="form-error" id="nameError" role="alert" aria-live="polite"></span>
+        </div>
+
+        <!-- Campo: E-mail -->
+        <div class="form-group">
+          <label for="email" class="form-label">
+            E-mail <span aria-hidden="true" class="required-mark">*</span>
+          </label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            class="form-input"
+            placeholder="seu@email.com"
+            autocomplete="email"
+            aria-required="true"
+            aria-describedby="emailError"
+          />
+          <span class="form-error" id="emailError" role="alert" aria-live="polite"></span>
+        </div>
+
+        <!-- Campo: Mensagem -->
+        <div class="form-group">
+          <label for="message" class="form-label">
+            Mensagem <span aria-hidden="true" class="required-mark">*</span>
+          </label>
+          <textarea
+            id="message"
+            name="message"
+            class="form-input form-textarea"
+            placeholder="Escreva sua mensagem aqui..."
+            rows="5"
+            aria-required="true"
+            aria-describedby="messageError"
+          ></textarea>
+          <span class="form-error" id="messageError" role="alert" aria-live="polite"></span>
+        </div>
+
+        <!-- Botão de envio -->
+        <button type="submit" class="btn btn--primary btn--full" id="submitBtn">
+          Enviar mensagem ✉️
+        </button>
+
+      </form>
+    </div>
+  </section>
+
+
+  <!-- ================================================
+       RODAPÉ (FOOTER)
+  ================================================ -->
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 <strong>Arthur Fenner</strong>. Desenvolvido em HTML5, CSS3 e JavaScript.</p>
+    </div>
+  </footer>
+
+
+  <!-- ================================================
+       MODAL DE CONFIRMAÇÃO DE ENVIO
+       Exibido pelo JavaScript após o envio bem-sucedido
+       do formulário de contato.
+  ================================================ -->
+  <div class="modal-overlay"
+       id="modalOverlay"
+       role="dialog"
+       aria-modal="true"
+       aria-labelledby="modalTitle"
+       aria-describedby="modalText">
+    <div class="modal">
+      <div class="modal__icon" aria-hidden="true">✅</div>
+      <h2 class="modal__title" id="modalTitle">Mensagem enviada!</h2>
+      <p class="modal__text" id="modalText">
+        Obrigado pelo contato. Retornarei em breve!
+      </p>
+      <button class="btn btn--primary" id="modalClose">
+        Fechar
+      </button>
+    </div>
+  </div>
+
+
+  <!-- Script principal — carregado ao final do body para não bloquear a renderização -->
+  <script src="js/script.js"></script>
+</body>
+</html>
